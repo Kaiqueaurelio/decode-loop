@@ -218,7 +218,7 @@ fn main() -> eframe::Result {
     let audio = audio_out::AudioHost::new(session.renderer.clone(), input.clone());
 
     let chrome = custom_chrome();
-    let app_title = if nightly { "LoopCraft Nightly" } else { "LoopCraft" };
+    let app_title = if nightly { "Decode Loop Nightly" } else { "Decode Loop" };
     let app_id = if nightly { build_flavor::NIGHTLY_APP_ID } else { build_flavor::APP_ID };
     let mut options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()

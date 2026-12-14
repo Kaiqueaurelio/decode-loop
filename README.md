@@ -1,18 +1,7 @@
-<p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.png">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.png" width="200">
-    </picture>
-  </a>
-</p>
 
 
-<p align="center">
-  <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.loopcraft.png" width="128" height="128" alt="LoopCraft icon: an engraved woodpecker on a purple tile">
-</p>
 
-<h1 align="center">LoopCraft</h1>
+<h1 align="center">Decode Loop</h1>
 
 <p align="center">
   <b>Beats, patterns and songs; an open-source, pattern-based music workstation, built in pure Rust.</b>
@@ -20,7 +9,7 @@
 
 <p align="center">
   A fast, open-source way to write, arrange and mix music. It runs natively on
-  macOS, Windows, Linux and FreeBSD, and in the browser via WebAssembly. Built by the ArtCraft team.
+  macOS, Windows, Linux and FreeBSD, and in the browser via WebAssembly. Mantido pela Decode Analytics.
 </p>
 
 <p align="center">
@@ -30,35 +19,28 @@
   <img alt="MCP server for agents" src="https://img.shields.io/badge/agents-MCP%20server-555555?style=flat-square">
   <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-555555?style=flat-square">
   <br>
-  <a href="https://sonarcloud.io/project/overview?id=storytold_loopcraft"><img alt="Scanned by SonarCloud" src="https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&logo=sonarqubecloud&logoColor=white"></a>
-  <a href="https://coderabbit.ai"><img alt="Reviewed by CodeRabbit" src="https://img.shields.io/coderabbit/prs/github/storytold/loopcraft?style=flat-square&label=Reviewed%20by%20CodeRabbit&logo=coderabbit"></a>
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
 <p align="center">
-  <a href="https://getartcraft.com/apps/loopcraft"><b>LoopCraft on getartcraft.com</b></a> ·
-  <a href="https://getartcraft.com/">ArtCraft</a> ·
-  <a href="https://getartcraft.com/apps">All Crafting Apps</a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/images/loopcraft-hero.png" alt="LoopCraft with its demo song open: the browser on the left, the playlist with coloured pattern clips across fourteen bars under its song overview, and on the right the channel rack with its step sequencer over the mixer" width="100%">
-  <br><sub><b>First Light</b>: every sound in it is synthesised by LoopCraft, and there isn't a sample in the file · <code>loopcraft --demo</code></sub>
+  <img src="docs/images/loopcraft-hero.png" alt="Decode Loop with its demo song open: the browser on the left, the playlist with coloured pattern clips across fourteen bars under its song overview, and on the right the channel rack with its step sequencer over the mixer" width="100%">
+  <br><sub><b>First Light</b>: every sound in it is synthesised by Decode Loop, and there isn't a sample in the file · <code>loopcraft --demo</code></sub>
 </p>
 
 > [!NOTE]
 > **ArtCraft is a community of artists from all walks of life.** Digital, generative, music,
-> games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**
 
 <p align="center">
   <a href="#a-look-around">A look around</a> ·
-  <a href="#made-in-loopcraft">Made in LoopCraft</a> ·
-  <a href="#why-loopcraft">Why LoopCraft</a> ·
+  <a href="#made-in-loopcraft">Made in Decode Loop</a> ·
+  <a href="#why-loopcraft">Why Decode Loop</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#status">Status</a> ·
   <a href="#downloads">Downloads</a> ·
@@ -81,16 +63,16 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-  <img src="docs/images/light-theme.png" alt="LoopCraft in its light theme: the same tiled desk on cool light grey panels with dark lettering and a violet accent" width="100%">
+  <img src="docs/images/light-theme.png" alt="Decode Loop in its light theme: the same tiled desk on cool light grey panels with dark lettering and a violet accent" width="100%">
   <p align="center"><sub><b>Three themes</b>: Charcoal by default, Dark for late nights, Light for bright rooms · Options ▸ Theme settings</sub></p>
 </td>
 </tr>
 </table>
 
-## Made in LoopCraft
+## Made in Decode Loop
 
 Four demo songs come with the app, each an original composition written for it and played only by
-LoopCraft's own instruments and effects. Open them from **File ▸ Demo songs**, or render one without a
+Decode Loop's own instruments and effects. Open them from **File ▸ Demo songs**, or render one without a
 window: `loopcraft-cli render --demo <name> -o song.wav`.
 
 | Song | Style | Open it with |
@@ -100,7 +82,7 @@ window: `loopcraft-cli render --demo <name> -o song.wav`.
 | **Rainy Window** | A swung lo-fi beat | `--demo rainy-window` |
 | **Tide Pools** | Ambient, in 6/8 | `--demo tide-pools` |
 
-## Why LoopCraft
+## Why Decode Loop
 
 - **Familiar.** The pattern-based way of making music: a channel rack with a step sequencer, a piano
   roll, a playlist to arrange patterns, audio and automation, and a mixer. The windows, menus and
@@ -121,7 +103,6 @@ You need [Rust](https://rustup.rs/) 1.95 or newer; on Linux also the ALSA develo
 (`libasound2-dev` on Debian and Ubuntu).
 
 ```sh
-git clone https://github.com/storytold/loopcraft
 cd loopcraft
 
 cargo run --release -p loopcraft -- --demo                          # desktop app, with the demo song
@@ -150,7 +131,7 @@ Register the MCP server with Claude Code:
 claude mcp add loopcraft -- /path/to/loopcraft-cli mcp
 ```
 
-Everything LoopCraft can do is a command with an id, and every control on screen has a name, so an agent
+Everything Decode Loop can do is a command with an id, and every control on screen has a name, so an agent
 works it four ways that share one command set:
 
 - **MCP.** An agent lists the commands, makes a beat, inspects the result as JSON and renders it. Bridged
@@ -168,10 +149,10 @@ own work and export it, using nothing but MCP. The details are in [`docs/agents.
 
 ## Status
 
-LoopCraft is under active development. [**ROADMAP.md**](ROADMAP.md) has the milestones and our estimate
+Decode Loop is under active development. [**ROADMAP.md**](ROADMAP.md) has the milestones and our estimate
 of the distance; [`docs/parity.md`](docs/parity.md) is a generated list of which menu actions exist.
 
-**Where we are: early alpha.** LoopCraft covers the core loop of making a track and a fair amount around
+**Where we are: early alpha.** Decode Loop covers the core loop of making a track and a fair amount around
 it, which is still a modest part of what a mature workstation does. This is what works today; every
 window is covered step by step in the [user manual](docs/manual/README.md).
 
@@ -242,7 +223,6 @@ window is covered step by step in the [user manual](docs/manual/README.md).
   system's own settings, or are set in the settings ([`docs/accessibility.md`](docs/accessibility.md)).
 
 **What's missing:** many more instruments and effects, plugin parameters as automation targets, signed
-installers and a hosted web app. If something on that list matters to you, [tell us](https://discord.gg/artcraft):
 it changes what we build next.
 
 **Workspace:** `crates/{dsp, midi, project, audio, audiofile, engine, automation, plugins, ui-egui}` and
@@ -254,9 +234,7 @@ in [`AGENTS.md`](AGENTS.md). Every bundled asset is listed with its licence in [
 
 ## Downloads
 
-**New to LoopCraft?** Download it from the [LoopCraft page on getartcraft.com](https://getartcraft.com/apps/loopcraft). That's the easiest way to install it.
 
-**Want a specific build or format?** On GitHub, the [latest release](https://github.com/storytold/loopcraft/releases/latest) has every build listed below, and [all releases](https://github.com/storytold/loopcraft/releases) has earlier versions and their notes. `<ver>` in the file names is the version number, and `SHA256SUMS.txt` lists a checksum for every file.
 
 ### Windows
 
@@ -299,41 +277,19 @@ The installers aren't code-signed yet, so Windows asks before the first launch.
 
 ## The Crafting Apps
 
-LoopCraft is one of the **Crafting Apps**: free, open-source creative tools from the
-[ArtCraft](https://getartcraft.com/) team, each written from scratch in Rust and each able to
+Decode Loop is one of the **Crafting Apps**: free, open-source creative tools from the
 stand on its own.
 
 | | App | What it's for | Code | Learn more |
 |:-:|---|---|---|---|
-| <img src="assets/app-icon/hicolor/64x64/apps/ai.storyteller.loopcraft.png" alt="" width="32" height="32"> | **LoopCraft** | **Beats, patterns and songs · you are here** | [GitHub](https://github.com/storytold/loopcraft) |  |
-| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | Image editing: layers, masks, type and real PSD files | [GitHub](https://github.com/storytold/photocraft) | [Website](https://getartcraft.com/apps/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Vector illustration | [GitHub](https://github.com/storytold/vectorcraft) | [Website](https://getartcraft.com/apps/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Video editing, color and sound | [GitHub](https://github.com/storytold/filmcraft) | [Website](https://getartcraft.com/apps/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Photo library and raw development | [GitHub](https://github.com/storytold/lightcraft) | [Website](https://getartcraft.com/apps/lightcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | Reading, organizing and protecting PDFs | [GitHub](https://github.com/storytold/pdfcraft) | [Website](https://getartcraft.com/apps/pdfcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics and visual effects | [GitHub](https://github.com/storytold/effectcraft) | [Website](https://getartcraft.com/apps/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Page layout and publishing | [GitHub](https://github.com/storytold/designcraft) | [Website](https://getartcraft.com/apps/designcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/gridcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.gridcraft.png" alt="" width="32" height="32"> | **GridCraft** | Spreadsheets and data | [GitHub](https://github.com/storytold/gridcraft) | [Website](https://getartcraft.com/apps/gridcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/deckcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.deckcraft.png" alt="" width="32" height="32"> | **DeckCraft** | Presentations and slide shows | [GitHub](https://github.com/storytold/deckcraft) | [Website](https://getartcraft.com/apps/deckcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/cadcraft/main/assets/app-icon/cadcraft-64.png" alt="" width="32" height="32"> | **CADCraft** | Computer-aided design and drafting | [GitHub](https://github.com/storytold/cadcraft) | [Website](https://getartcraft.com/apps/cadcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/soundcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.soundcraft.png" alt="" width="32" height="32"> | **SoundCraft** | Recording, editing and mixing audio | [GitHub](https://github.com/storytold/soundcraft) | [Website](https://getartcraft.com/apps/soundcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/wordcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.wordcraft.png" alt="" width="32" height="32"> | **WordCraft** | Writing and document design | [GitHub](https://github.com/storytold/wordcraft) | [Website](https://getartcraft.com/apps/wordcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/figcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.figcraft.png" alt="" width="32" height="32"> | **FigCraft** | Interface design, components and prototypes | [GitHub](https://github.com/storytold/figcraft) | [Website](https://getartcraft.com/apps/figcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/anicraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.anicraft.png" alt="" width="32" height="32"> | **AniCraft** | 2D vector animation | [GitHub: AniCraft](https://github.com/storytold/anicraft) | [Website](https://getartcraft.com/apps/anicraft) |
-|  | **ArtCraft** | AI-assisted image and video creation | [GitHub: ArtCraft](https://github.com/storytold/artcraft) | [Website](https://getartcraft.com/) |
 | <img src="https://raw.githubusercontent.com/storytold/craft-launcher/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.artcraft-launcher.png" alt="" width="32" height="32"> | **ArtCraft Launcher** | Discover and install Craft apps | [GitHub: ArtCraft Launcher](https://github.com/storytold/craft-launcher) | [Releases](https://github.com/storytold/craft-launcher/releases) |
-| <img src="https://raw.githubusercontent.com/storytold/craft-anything/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.craft-anything.png" alt="" width="32" height="32"> | **Craft Anything** | Inspect and build software | [GitHub: Craft Anything](https://github.com/storytold/craft-anything) | [Website](https://getartcraft.com/apps/craft-anything) |
 | <img src="https://raw.githubusercontent.com/storytold/fontcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.fontcraft.png" alt="" width="32" height="32"> | **FontCraft** | Browse, compare and manage fonts | [GitHub: FontCraft](https://github.com/storytold/fontcraft) |  |
-| <img src="https://raw.githubusercontent.com/storytold/materialcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.materialcraft.png" alt="" width="32" height="32"> | **MaterialCraft** | Procedural materials | [GitHub: MaterialCraft](https://github.com/storytold/materialcraft) | [Website](https://getartcraft.com/apps/materialcraft) |
 | <img src="https://raw.githubusercontent.com/storytold/stencilcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.stencilcraft.png" alt="" width="32" height="32"> | **StencilCraft** | Stencil design and cutting preparation | [GitHub: StencilCraft](https://github.com/storytold/stencilcraft) |  |
-| <img src="https://raw.githubusercontent.com/storytold/texturecraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.texturecraft.png" alt="" width="32" height="32"> | **TextureCraft** | 3D texture painting | [GitHub: TextureCraft](https://github.com/storytold/texturecraft) | [Website](https://getartcraft.com/apps/texturecraft) |
 
-And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video studio for artists who want real control.
 
 <br>
 
 <p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
 <h3 align="center">Come make things with us</h3>
@@ -346,39 +302,32 @@ And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video stud
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/artcraft"><b>discord.gg/artcraft</b></a> ·
-  <a href="https://getartcraft.com/">getartcraft.com</a> ·
-  <a href="https://getartcraft.com/apps">The Crafting Apps</a> ·
-  <a href="https://getartcraft.com/apps/loopcraft">LoopCraft</a>
 </p>
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=storytold/loopcraft&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Floopcraft&type=date&legend=top-left)
 
 ## License and credits
 
-LoopCraft is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
-Copyright (c) 2026 ArtCraft Team and the LoopCraft contributors. Required notices are in [NOTICE](NOTICE).
+Decode Loop is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+Copyright (c) 2026 ArtCraft Team and the Decode Loop contributors. Required notices are in [NOTICE](NOTICE).
 
 Bundled fonts, icons, images and other assets keep their own open licenses; each one is listed
 with its author, source and license in [ATTRIBUTION.md](ATTRIBUTION.md).
 
-LoopCraft ships no samples: its drum sounds are synthesised, and the demo songs are original
+Decode Loop ships no samples: its drum sounds are synthesised, and the demo songs are original
 compositions written for it. Audio decoding uses the [Symphonia](https://github.com/pdeljanov/Symphonia)
 decoders (MPL-2.0); the interface is built with [egui](https://github.com/emilk/egui) and set in [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) (SIL OFL 1.1),
 with the [craft-fonts](https://github.com/storytold/craft-fonts) faces (SIL OFL 1.1) for other scripts in builds made with them.
 Atomic saves, quitting the platform's way and the window frame come from the shared Crafting Apps libraries, [craft-libs](https://github.com/storytold/craft-libs).
 
-The app icon (an engraved woodpecker on a violet tile) is original work of the LoopCraft contributors,
+The app icon (an engraved woodpecker on a violet tile) is original work of the Decode Loop contributors,
 under the same license; its files are in [`assets/app-icon/`](assets/app-icon/).
 
 The ArtCraft name, wordmark and logos in [`docs/brand/`](docs/brand/) are trademarks of the
 ArtCraft Team and are not covered by this license. They may be used only unmodified, and only as
-part of this repository and LoopCraft, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
+part of this repository and Decode Loop, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
 Forks and modified versions must remove them.
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.png" width="28"></a><br>
-  <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
 </p>

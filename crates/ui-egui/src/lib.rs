@@ -1378,12 +1378,12 @@ impl LoopcraftApp {
             return;
         }
         let id = egui::Id::new("about");
-        egui::Window::new("About LoopCraft").id(id).open(&mut open).collapsible(false).resizable(false).anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0]).show(
+        egui::Window::new("About Decode Loop").id(id).open(&mut open).collapsible(false).resizable(false).anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0]).show(
             ctx,
             |ui| {
                 ui.add_space(8.0);
                 ui.vertical_centered(|ui| {
-                    ui.label(egui::RichText::new("LoopCraft").font(t::display(26.0)).color(t::ACCENT()));
+                    ui.label(egui::RichText::new("Decode Loop").font(t::display(26.0)).color(t::ACCENT()));
                     ui.label(format!("Version {}", env!("CARGO_PKG_VERSION")));
                     ui.add_space(6.0);
                     ui.label("Beats, patterns and songs. Free and open source,");
@@ -3411,7 +3411,7 @@ mod tests {
         assert!(app.styled && app.fonts_ready);
         let mut output = ctx.run_ui(egui::RawInput::default(), |ui| {
             // Fonts installed before the first pass are active on pass 0 (including custom families).
-            let galley = ui.ctx().fonts_mut(|f| f.layout_no_wrap("LoopCraft".into(), t::display(14.0), t::TEXT()));
+            let galley = ui.ctx().fonts_mut(|f| f.layout_no_wrap("Decode Loop".into(), t::display(14.0), t::TEXT()));
             assert!(galley.size().x > 0.0);
         });
         assert!(!output.textures_delta.set.is_empty());
